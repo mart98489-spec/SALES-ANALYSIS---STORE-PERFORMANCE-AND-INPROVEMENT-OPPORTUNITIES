@@ -9,7 +9,7 @@ A detailed performance analysis was conducted on the Abeokuta branch which recor
 The supermarket operates across five locations, but store performance is not uniform 
 
 --Management needs to understand 
-1 Which stores generates the lowest revenue
+1. Which stores generates the lowest revenue
 2 How monthly sales change throughout the year 
 3 how the lowest performing branch compares to the other branches
 4 How do customers pay for their purchases 
