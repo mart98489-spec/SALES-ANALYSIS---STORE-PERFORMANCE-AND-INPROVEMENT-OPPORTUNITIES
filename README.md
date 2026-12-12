@@ -50,4 +50,15 @@ The data preparation process involved
 6. Using store, product, customer and calendar information to support analysis
 
 # KEY PERFORMANCE INDCATORS (KPI)
+KPI                          PURPOSE
+1. Total Revenue                Measured the total sales generated
+2. Total Profit                 Measured the total profit generated
+3. Total Unit Sold              Measured the number of quantity sold
+4. Total Transaction            Counts distinct sales transactions
+5. Profit Margin                Measures profit as percentage revenue
+6. Average Transaction Value    Measures the average revenue transaction
+
+# DASHBORAD ANALYSIS
+
+
 
