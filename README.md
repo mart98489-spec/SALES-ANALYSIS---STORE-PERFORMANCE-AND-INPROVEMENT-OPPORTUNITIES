@@ -59,6 +59,19 @@ KPI                          PURPOSE
 6. Average Transaction Value    Measures the average revenue transaction
 
 # DASHBORAD ANALYSIS
+The project consists of two interconnected Power Bi dashboards, each designed to answer a different business question .
+
+# DASHBORAD 1: OVERALL SALES PERFORMANCE DASHBORAD 
+Objective: Evaluate the performance of all supermarket branches, identify the lowest revenue store and investigate the performance gaps contributing to its postion
+
+KEY AREAS OF ANALYSIS
+1. Overall sales revenue and profitability
+2. Revenue comparison across the stores locations
+3. identification of the lowest performing branch
+4. Comparison of store performance indicators
+5. Monthly sales performance and trend
+6. identification of areas in need of further investigation
+    
 
 
 
