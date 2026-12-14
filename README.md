@@ -61,7 +61,7 @@ KPI                          PURPOSE
 # DASHBORAD ANALYSIS
 The project consists of two interconnected Power Bi dashboards, each designed to answer a different business question .
 
-# DASHBORAD 1: OVERALL SALES PERFORMANCE DASHBORAD 
+# OVERALL SALES PERFORMANCE DASHBOARD 
 Objective: Evaluate the performance of all supermarket branches, identify the lowest revenue store and investigate the performance gaps contributing to its postion
 
 KEY AREAS OF ANALYSIS
@@ -72,6 +72,36 @@ KEY AREAS OF ANALYSIS
 5. Monthly sales performance and trend
 6. identification of areas in need of further investigation
 # OVERALL SALES PERFORMANCE DASHBORAD  (<img width="595" height="348" alt="DASH 1" src="https://github.com/user-attachments/assets/7c9b8a82-7a18-4b9f-b2a3-6cc3dde1d707" />)
+
+#  ABEOKUTA STORE PERFORMANCE DASHBOARD
+This Power Bi dashboard was designed to investigate the performance of abeokuta branch
+The dashboard includes:
+1. Kpi cards
+2. Monthly revenue trend
+3. Revenue by product category
+4. Payment method
+5. Revenue by product
+6. Revenue across all stores
+KEY FINDINGS :
+The analysis identified Abeokuta as the store with the lowest revenue across the other stores
+Earlier analysis produced the following Abeokuta figures
+METRIC                     RESUIT
+1. Total Revenue           10.44M
+2. Total Profit            2.47M
+3. Profit Margin           23.6%
+4. Total Transaction       287
+5. Total Unit Sold         1.240K
+6. Average Transaction     36.38K
+# ABEOKUTA STORE PERFORMANCE DASHBORAD(<img width="588" height="342" alt="DASH 2" src="https://github.com/user-attachments/assets/61916ac2-6dc5-46d8-9a77-c62fbd51b2ef" />)
+The analysis show that looking at the revenue alone is not enough and that all the other metrics provide additional context for understanding the branch 
+
+# RECOMMENDATION AND INPROVEMENT 
+1. Investigate months with weaker revenue and compare with month with stronger revenue to find out possible parttens
+2. prioritize high revenue productsv
+3. Investigate customer purchasing behavior
+4. Monitor transaction  performance
+
+
   
     
 
