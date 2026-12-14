@@ -71,7 +71,7 @@ KEY AREAS OF ANALYSIS
 4. Comparison of store performance indicators
 5. Monthly sales performance and trend
 6. identification of areas in need of further investigation
-# OVERALL SALES PERFORMANCE DASHBORAD  (<img width="595" height="348" alt="DASH 1" src="https://github.com/user-attachments/assets/7c9b8a82-7a18-4b9f-b2a3-6cc3dde1d707" />)
+
 
 #  ABEOKUTA STORE PERFORMANCE DASHBOARD
 This Power Bi dashboard was designed to investigate the performance of abeokuta branch
